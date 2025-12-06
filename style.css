@@ -1,0 +1,41 @@
+body {
+    background-color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+    border: 1px solid black;
+    display: inline-block;
+    padding: 20px;
+}
+
+h1 {
+    font-family: sans-serif;
+    text-decoration: underline;
+}
+
+.controls {
+    margin: 20px;
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+.sound-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.sound-btn {
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: lightgray;
+    border: 1px solid black;
+}
+
+.sound-btn:active {
+    background-color: gray;
+}
